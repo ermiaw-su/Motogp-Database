@@ -1,0 +1,85 @@
+/* Page Wrapper */
+.page {
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #f5f6fa;
+  min-height: 100vh;
+}
+
+/* Title */
+.page h1 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* Form Container */
+form {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  max-width: 500px;
+}
+
+/* Inputs */
+form input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Button */
+form button {
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background-color: #3498db;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+form button:hover {
+  background-color: #2980b9;
+}
+
+/* List Container */
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 500px;
+}
+
+/* List Item */
+ul li {
+  background: #ffffff;
+  margin-bottom: 10px;
+  padding: 12px 15px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* Delete Button */
+ul li button {
+  background-color: #e74c3c;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background-color 0.2s ease;
+}
+
+ul li button:hover {
+  background-color: #c0392b;
+}
